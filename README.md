@@ -1,5 +1,7 @@
-## Hi there 👋
 
+<p align="center">
+  <img src="bouquet.gif" width="400">
+</p>
 <!--
 **salmahossam1/salmahossam1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
