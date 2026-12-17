@@ -1,6 +1,6 @@
-<img align="right" src="bouquet.gif" width="180" alt="Animated digital flower bouquet" />
-
 # Hi, I'm Salma Hossam 🌷
+
+<img align="right" src="bouquet.gif" width="160" alt="Animated digital flower bouquet" />
 
 **AI & Data Science Student · Data Engineering · Machine Learning**
 
